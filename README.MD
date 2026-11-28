@@ -14,12 +14,47 @@
 5. thats probably All for Now in **Phase 0**
 
 
-### Phase 1 - [26 | 11 | 2026 - 27 | 11 | 2026 ]
+### Phase 1 - [26 | 11 | 2026 -> 27 | 11 | 2026 ]
 1. Exploring NIX Store and How it works
 2. Nix Path [Understanding NIX](./Understanding_Nix.md)
 3. It took me 3 Days For Just Understanding nix and path-info.
 4. Lets Go Ahead...
 
+### Phase 2 = [28 | 11 | 2026 -> -|-|-]
+![Data Layer Files Layout in `src`](./Assets/Images/Markdown/image.png)
+
+1. Initialyzing All the files required for Data Layer 
+
+... {WORK IN PROGRESS} 😒
 ## Releases
 
 Push a version tag beginning with `v` to create a GitHub Release with downloadable Linux and macOS `.tar.gz` bundles and a Windows `.zip` bundle. Linux and macOS are built with Nix on their native runners; Windows is built with Cargo on its native runner because Nix does not run natively on Windows. Each filename includes the platform and runner architecture.
+
+        Rules I'm fixing now
+        Tree = one generation root.
+        Height = unique size (what deleting only that generation would free).
+        Shared paths are drawn once, as common soil.
+        Harvest is dry-run first. The real delete needs an explicit confirmation and goes through the standard Nix tools.
+        Never touch the current or booted generation.
+        Not in v1
+        wgpu or any GUI
+        Animations, seasons, health score (Phase 7 extras)
+        Comparing two machines, "why is this here?" mode
+        Proof it works
+
+        [ ] Unique-size numbers match what Nix's dead-path listing reports after a dry run
+        [ ] Unit tests run against a saved fixture, not my live store
+        [ ] UI never freezes during a scan
+        [ ] nix run works from the flake
+        [ ] README explains how unique size is computed and the harvest safety rules
+
+|DAYS|PHASE|DATE
+|:-:|:-:|:-:|
+|1|Setup and understand the data| 27/Nov 26|
+|2-3|Data layer| -
+|4-5|Garden model| -
+|6-7|TUI| -
+|8-9|Rings|-
+|10-11|Harvest|-
+|12-13|Polish|-
+|14|Package, publish, buffer|-
