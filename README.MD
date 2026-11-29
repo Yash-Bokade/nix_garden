@@ -28,7 +28,7 @@
 ... {WORK IN PROGRESS} 😒
 ## Releases
 
-Push a version tag beginning with `v` to create a GitHub Release with downloadable Linux and macOS `.tar.gz` bundles and a Windows `.zip` bundle. Linux and macOS are built with Nix on their native runners; Windows is built with Cargo on its native runner because Nix does not run natively on Windows. Each filename includes the platform and runner architecture.
+Push a version tag beginning with `v` to create a GitHub Release with downloadable Linux and macOS `.tar.gz` bundles and a Windows `.zip` bundle. Linux is built with Nix; macOS and Windows are built with Cargo on their native runners. The release job publishes any platform artifacts that built successfully, even if another platform build fails. Each filename includes the platform and runner architecture.
 
         Rules I'm fixing now
         Tree = one generation root.
