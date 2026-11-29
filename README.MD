@@ -20,10 +20,13 @@
 3. It took me 3 Days For Just Understanding nix and path-info.
 4. Lets Go Ahead...
 
-### Phase 2 = [28 | 11 | 2026 -> -|-|-]
+### Phase 2|3|4|5 = [28 | 11 | 2026 -> -|-|-]
 ![Data Layer Files Layout in `src`](./Assets/Images/Markdown/image.png)
 
 1. Initialyzing All the files required for Data Layer 
+2. Addied A simple Garden rs file for tree and soild Management
+3. Solid Garden TUI Build.
+
 
 ... {WORK IN PROGRESS} 😒
 ## Releases
@@ -51,9 +54,9 @@ Push a version tag beginning with `v` to create a GitHub Release with downloadab
 |DAYS|PHASE|DATE
 |:-:|:-:|:-:|
 |1|Setup and understand the data| 27/Nov 26|
-|2-3|Data layer| -
-|4-5|Garden model| -
-|6-7|TUI| -
+|2-3|Data layer| 28-29/Nov 26| 
+|4-5|Garden model| 29/Nov 26|
+|6-7|TUI| 29/Nov 26 [Sarted]|
 |8-9|Rings|-
 |10-11|Harvest|-
 |12-13|Polish|-

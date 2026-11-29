@@ -1,9 +1,15 @@
-//! Nix Garden data layer. Knows nothing about any UI.
+//! Nix Garden. The data layer (model, collect, graph, garden, cache) knows
+//! nothing about the UI; the TUI (app, ui, theme) sits on top of it.
 
+pub mod app;
 pub mod cache;
 pub mod collect;
+pub mod fmt;
+pub mod garden;
 pub mod graph;
 pub mod model;
+pub mod theme;
+pub mod ui;
 
 use anyhow::Result;
 use std::time::{SystemTime, UNIX_EPOCH};
